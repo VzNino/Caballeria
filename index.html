@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caballeria</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="form-panel" aria-labelledby="form-title">
+        <div class="title-block">
+          <div class="rank-badge" aria-hidden="true">III</div>
+          <p class="eyebrow">Registro de unidad</p>
+          <h1 id="form-title">Caballeria</h1>
+          <p class="subtitle">Acceso para miembros del escuadron</p>
+        </div>
+
+        <form action="https://formspree.io/f/mlgqdodg" method="POST">
+          <label for="discord-nick">Nick de Discord</label>
+          <input
+            id="discord-nick"
+            type="text"
+            name="discord_nick"
+            placeholder="Soldado#0000"
+            autocomplete="off"
+            required
+          />
+
+          <label for="message">Mensaje <span>(opcional)</span></label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Informe opcional"
+          ></textarea>
+
+          <button type="submit">Enviar solicitud</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
